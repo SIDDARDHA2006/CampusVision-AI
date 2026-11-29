@@ -162,6 +162,9 @@ scripts/       Environment and preprocessing helper scripts
 
 ## License
 
-No license has been assigned to this repository. Unless a license is added,
-standard copyright applies; public visibility alone does not grant permission
-to reuse or redistribute the project.
+This project is licensed under the MIT License.
+
+You are free to use, modify, and distribute this software, subject to the terms
+and conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the complete license information.
