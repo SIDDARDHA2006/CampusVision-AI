@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #f2f5f8;
+  color: #0f1b2d;
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid #2450d8;
+  outline-offset: 2px;
+}
+
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(15, 27, 45, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 27, 45, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* The one animated moment: the hero sketch draws itself. */
+.draw-in * {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.6s ease-out forwards;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .draw-in * {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and generated/user data
+*.db
+/backend/storage/uploads/*
+!/backend/storage/uploads/.gitkeep
+/backend/storage/outputs/*
+!/backend/storage/outputs/.gitkeep
+/dataset/raw/*
+!/dataset/raw/.gitkeep
+/dataset/processed/*
+!/dataset/processed/.gitkeep
+/ml/models/*
+!/ml/models/.gitkeep
+/outputs/uploads/*
+!/outputs/uploads/.gitkeep
+/outputs/generated/*
+!/outputs/generated/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
